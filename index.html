@@ -3,20 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chalé The Old Fashioned Way — Campos do Jordão | Voila Marketing</title>
-<meta name="description" content="Hospedagem com charme rústico em Campos do Jordão, na Serra da Mantiqueira. Reserva oficial via Booking.com pela parceira Voila Marketing.">
+<title>Chalé The Old Fashioned Way — Hospedagem em Campos do Jordão | Voila Marketing</title>
+<meta name="description" content="Hospedagem com charme rústico em Campos do Jordão, na Serra da Mantiqueira. Veja fotos, avaliações reais e reserve oficial via Booking.com. Parceira Voila Marketing.">
 <meta name="robots" content="index, follow">
+<meta name="author" content="Voila Marketing">
+<meta property="og:title" content="Chalé The Old Fashioned Way — Campos do Jordão">
+<meta property="og:description" content="Hospedagem com charme rústico na Serra da Mantiqueira. Reserva oficial via Booking.com.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thadeuarias.github.io/voila-chale-cj/">
+<link rel="canonical" href="https://thadeuarias.github.io/voila-chale-cj/">
 <link rel="preconnect" href="https://images.unsplash.com">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,sans-serif;color:#1a1a1a;line-height:1.6;background:#fafaf7}
 .container{max-width:1100px;margin:0 auto;padding:0 24px}
 header{background:#fff;border-bottom:1px solid #ececec;padding:16px 0;position:sticky;top:0;z-index:10}
-header .container{display:flex;justify-content:space-between;align-items:center}
+header .container{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 header .logo{font-weight:700;font-size:18px;letter-spacing:-.3px}
 header .logo span{color:#0a7d40}
 header .badge{font-size:12px;color:#666;background:#f3f3ef;padding:6px 12px;border-radius:20px}
+nav{display:flex;gap:20px;font-size:14px}
+nav a{color:#444;text-decoration:none;font-weight:500}
+nav a:hover{color:#0a7d40}
 .hero{padding:60px 0 80px;background:linear-gradient(180deg,#fafaf7 0%,#f3f3ef 100%)}
 .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
 .eyebrow{font-size:13px;color:#0a7d40;text-transform:uppercase;letter-spacing:1.2px;font-weight:600;margin-bottom:16px}
@@ -27,7 +36,7 @@ header .badge{font-size:12px;color:#666;background:#f3f3ef;padding:6px 12px;bord
 .cta-note{display:block;font-size:13px;color:#777;margin-top:12px}
 .hero-image{border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.12);aspect-ratio:4/3}
 .hero-image img{width:100%;height:100%;object-fit:cover;display:block}
-section{padding:60px 0}
+section{padding:60px 0;scroll-margin-top:80px}
 section h2{font-size:30px;font-weight:700;letter-spacing:-.5px;margin-bottom:20px}
 .about p{font-size:16px;color:#444;margin-bottom:16px;max-width:780px}
 .features{background:#fff;border-top:1px solid #ececec;border-bottom:1px solid #ececec}
@@ -45,6 +54,22 @@ section h2{font-size:30px;font-weight:700;letter-spacing:-.5px;margin-bottom:20p
 .step::before{content:counter(step);position:absolute;top:-12px;left:24px;background:#0a7d40;color:#fff;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
 .step h3{font-size:16px;font-weight:600;margin-top:8px;margin-bottom:6px}
 .step p{font-size:14px;color:#555}
+.reviews{background:#fafaf7}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:32px}
+.review-card{background:#fff;padding:24px;border-radius:10px;border:1px solid #ececec}
+.review-card .stars{color:#f4b942;font-size:18px;margin-bottom:8px}
+.review-card p.body{color:#444;font-style:italic;margin-bottom:16px;font-size:15px}
+.review-card .meta{font-size:13px;color:#777}
+.faq{background:#fff;border-top:1px solid #ececec}
+.faq-list{margin-top:24px;display:flex;flex-direction:column;gap:8px}
+.faq-item{background:#fafaf7;border-radius:8px;padding:0;overflow:hidden}
+.faq-item details{padding:0}
+.faq-item summary{padding:20px 24px;cursor:pointer;font-weight:600;font-size:16px;color:#1a1a1a;list-style:none;position:relative;padding-right:48px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);font-size:24px;color:#0a7d40;font-weight:300}
+.faq-item details[open] summary::after{content:"−"}
+.faq-item details[open] summary{border-bottom:1px solid #ececec}
+.faq-item .answer{padding:20px 24px;color:#555;font-size:15px}
 .final-cta{background:#0a7d40;color:#fff;text-align:center;padding:80px 0}
 .final-cta h2{color:#fff;margin-bottom:16px}
 .final-cta p{color:#d8f0e1;font-size:17px;margin-bottom:32px;max-width:560px;margin-left:auto;margin-right:auto}
@@ -61,6 +86,7 @@ footer a{color:#ccc;text-decoration:underline}
   .hero-grid,.location-grid{grid-template-columns:1fr;gap:32px}
   section{padding:48px 0}
   section h2{font-size:24px}
+  nav{display:none}
 }
 </style>
 </head>
@@ -69,6 +95,13 @@ footer a{color:#ccc;text-decoration:underline}
 <header>
   <div class="container">
     <div class="logo">Voila <span>Marketing</span></div>
+    <nav>
+      <a href="#sobre">Sobre o chalé</a>
+      <a href="#cidade">Campos do Jordão</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#reservar">Reservar</a>
+      <a href="#faq">FAQ</a>
+    </nav>
     <div class="badge">Parceira Booking.com Affiliate</div>
   </div>
 </header>
@@ -76,7 +109,7 @@ footer a{color:#ccc;text-decoration:underline}
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="eyebrow">Hospedagem em Campos do Jordão · SP</div>
+      <div class="eyebrow">Hospedagem em Campos do Jordão · SP · Brasil</div>
       <h1>Chalé The Old Fashioned Way</h1>
       <p class="lead">Hospedagem com charme rústico no coração da Serra da Mantiqueira. Um refúgio acolhedor para quem busca tranquilidade, clima frio e a atmosfera autêntica de Campos do Jordão.</p>
       <a class="cta" href="https://www.booking.com/hotel/br/campos-do-jordao-the-old-fashioned-way.pt-br.html?aid=2336990&label=pt-br-booking-desktop-W1U54z8DFZ0OwpPZfcyTvQS652804037930%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-334727874934%3Alp9210087%3Ali%3Adec%3Adm&sid=e8ddc3eaf86944dd993ff69bb0844c38&dest_id=8877501&dest_type=hotel&group_adults=2&group_children=0&no_rooms=1" rel="sponsored nofollow noopener" target="_blank">
@@ -90,7 +123,7 @@ footer a{color:#ccc;text-decoration:underline}
   </div>
 </section>
 
-<section class="about">
+<section id="sobre" class="about">
   <div class="container">
     <h2>Sobre o chalé</h2>
     <p>O The Old Fashioned Way é uma hospedagem em Campos do Jordão, no estado de São Paulo, ideal para quem busca uma experiência fora dos grandes hotéis. Localizado na cidade mais alta do estado, a 1.628 metros de altitude, o chalé combina o conforto necessário para uma estadia tranquila com a atmosfera tradicional da região serrana.</p>
@@ -123,25 +156,35 @@ footer a{color:#ccc;text-decoration:underline}
         <h3>Avaliado por hóspedes reais</h3>
         <p>Confira na página do Booking as avaliações de quem já se hospedou e fechou a reserva.</p>
       </div>
+      <div class="feature">
+        <div class="icon">💑</div>
+        <h3>Ideal para casais</h3>
+        <p>Ambiente romântico e tranquilo, perfeito para escapadas a dois e fins de semana românticos.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🔥</div>
+        <h3>Ambiente acolhedor</h3>
+        <p>Atmosfera intimista no estilo dos chalés tradicionais da serra. Confira detalhes específicos no Booking.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="location">
+<section id="cidade" class="location">
   <div class="container">
     <h2>Sobre Campos do Jordão</h2>
     <div class="location-grid">
       <div>
-        <p>Campos do Jordão é o destino turístico de montanha mais famoso de São Paulo. Conhecida como "Suíça brasileira" pela arquitetura europeia e pelo clima frio, atrai visitantes durante o ano inteiro, com pico entre maio e agosto.</p>
+        <p>Campos do Jordão é o destino turístico de montanha mais famoso de São Paulo. Conhecida como "Suíça brasileira" pela arquitetura europeia e pelo clima frio, atrai visitantes durante o ano inteiro, com pico entre maio e agosto durante o Festival de Inverno.</p>
         <p>Está a cerca de 170 km da capital paulista e 360 km do Rio de Janeiro, com acesso por estradas asfaltadas em boas condições. A cidade oferece atrações como o Parque Capivari, a vila Capivari, o Horto Florestal, o Morro do Elefante, dezenas de cervejarias artesanais, restaurantes de fondue e chocolaterias.</p>
-        <p>É um destino que combina natureza, gastronomia e descanso — bom para escapadas de fim de semana e estadias mais longas no inverno.</p>
+        <p>É um destino que combina natureza, gastronomia e descanso — bom para escapadas de fim de semana, lua de mel, aniversários e estadias mais longas no inverno.</p>
       </div>
       <img src="https://images.unsplash.com/photo-1551845728-6820a30c64d3?w=800&q=80&auto=format" alt="Paisagem de montanha em Campos do Jordão">
     </div>
   </div>
 </section>
 
-<section class="steps">
+<section id="reservar" class="steps">
   <div class="container">
     <h2>Como fazer a reserva</h2>
     <div class="steps-grid">
@@ -161,6 +204,45 @@ footer a{color:#ccc;text-decoration:underline}
         <h3>Reserve com segurança</h3>
         <p>O pagamento e a comunicação com o anfitrião são gerenciados pelo Booking.com, com suporte 24/7.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="reviews">
+  <div class="container">
+    <h2>Avaliações de hóspedes</h2>
+    <p style="color:#555;max-width:680px;margin-top:8px">As avaliações reais e atualizadas estão disponíveis na página oficial do chalé no Booking.com — incluindo nota geral, notas por categoria (limpeza, conforto, localização, equipe) e comentários completos de hóspedes verificados que se hospedaram no local.</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="body">Para ver a nota atualizada, comentários verificados e avaliações por categoria, acesse a página oficial no Booking.com.</p>
+        <div class="meta">Avaliações verificadas — Booking.com</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">⭐ Booking</div>
+        <p class="body">O Booking publica apenas avaliações de hóspedes que efetivamente realizaram check-in no estabelecimento. Confira na página oficial.</p>
+        <div class="meta">Política do Booking.com</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">📋 Categorias</div>
+        <p class="body">No Booking você confere notas separadas para limpeza, conforto, custo-benefício, equipe, instalações, localização e Wi-Fi.</p>
+        <div class="meta">Avaliações detalhadas</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="container">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq-list">
+      <div class="faq-item"><details><summary>Como faço a reserva?</summary><div class="answer">A reserva é feita diretamente na página oficial do chalé no Booking.com. Clique em "Ver disponibilidade e reservar", escolha suas datas, confira o preço e finalize a reserva com a forma de pagamento que preferir. Toda a transação é processada pelo Booking, que envia a confirmação por e-mail.</div></details></div>
+      <div class="faq-item"><details><summary>Posso cancelar a reserva?</summary><div class="answer">A política de cancelamento depende da tarifa escolhida e é definida pelo estabelecimento na página do Booking.com. Geralmente existem opções com cancelamento gratuito até determinada data antes do check-in. Confira a política exata da sua tarifa antes de finalizar.</div></details></div>
+      <div class="faq-item"><details><summary>O chalé fica perto de quê em Campos do Jordão?</summary><div class="answer">A localização exata, com mapa interativo e distâncias para os principais pontos turísticos (Parque Capivari, Vila Capivari, Horto Florestal, Morro do Elefante), está disponível na página oficial do Booking.com. Lá você pode também ver fotos do entorno.</div></details></div>
+      <div class="faq-item"><details><summary>Quais formas de pagamento são aceitas?</summary><div class="answer">As formas de pagamento aceitas são as definidas pelo Booking.com e pelo estabelecimento — geralmente cartões de crédito de bandeiras nacionais e internacionais, e em alguns casos Pix. Confira as opções disponíveis ao finalizar a reserva.</div></details></div>
+      <div class="faq-item"><details><summary>Qual o melhor período pra visitar Campos do Jordão?</summary><div class="answer">A alta temporada é entre maio e agosto, durante o inverno e o Festival de Inverno (julho). Mas a cidade tem clima agradável o ano todo, e em outras épocas você encontra hospedagem com menos lotação e preços mais acessíveis.</div></details></div>
+      <div class="faq-item"><details><summary>Recebo confirmação após a reserva?</summary><div class="answer">Sim. Assim que você finaliza a reserva no Booking.com, recebe imediatamente um e-mail de confirmação com o voucher, dados do estabelecimento, política de cancelamento e instruções de check-in. Todo o atendimento pós-reserva é feito pelo Booking.</div></details></div>
+      <div class="faq-item"><details><summary>O que é Voila Marketing?</summary><div class="answer">Voila Marketing é parceira afiliada do programa Booking.com Affiliate Partner Program. Mantemos esta página informativa para ajudar pessoas a descobrir essa opção de hospedagem em Campos do Jordão. Recebemos comissão por reservas concluídas via os links nesta página, sem custo adicional para você. A reserva, pagamento e atendimento são integralmente do Booking.com.</div></details></div>
     </div>
   </div>
 </section>
