@@ -35,6 +35,9 @@ nav a:hover{color:#0a7d40}
 .fact{background:#e8f5ec;color:#0a7d40;padding:6px 12px;border-radius:20px;font-size:13px;font-weight:600}
 .cta{display:inline-flex;align-items:center;gap:8px;background:#0a7d40;color:#fff;padding:16px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:16px;transition:transform .15s ease,background .15s ease;box-shadow:0 4px 12px rgba(10,125,64,.25)}
 .cta:hover{background:#086632;transform:translateY(-2px)}
+.cta-group{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.cta.cta-airbnb{background:#FF385C;box-shadow:0 4px 12px rgba(255,56,92,.25)}
+.cta.cta-airbnb:hover{background:#E0314F}
 .cta-note{display:block;font-size:13px;color:#777;margin-top:12px}
 .hero-image{border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.12);aspect-ratio:4/3}
 .hero-image img{width:100%;height:100%;object-fit:cover;display:block}
@@ -137,10 +140,15 @@ footer strong{color:#fff;font-size:14px;display:block;margin-bottom:6px}
         <span class="fact">Wi-Fi grátis</span>
         <span class="fact">Estacionamento grátis</span>
       </div>
-      <a class="cta" href="https://www.booking.com/hotel/br/campos-do-jordao-the-old-fashioned-way.pt-br.html?aid=2336990&label=pt-br-booking-desktop-W1U54z8DFZ0OwpPZfcyTvQS652804037930%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-334727874934%3Alp9210087%3Ali%3Adec%3Adm&sid=e8ddc3eaf86944dd993ff69bb0844c38&dest_id=8877501&dest_type=hotel&dist=0&group_adults=2&group_children=0&hapos=2&hpos=2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1774463307&srpvid=194f81e14a5c04c4&type=total&ucfs=1&chal_t=1778609577022&force_referer=" rel="sponsored nofollow noopener" target="_blank">
-        Ver disponibilidade e reservar →
-      </a>
-      <span class="cta-note">Você é direcionado para a página oficial no Booking.com</span>
+      <div class="cta-group">
+        <a class="cta" href="https://www.booking.com/hotel/br/campos-do-jordao-the-old-fashioned-way.pt-br.html?aid=2336990&label=tf-cj-chale" rel="sponsored nofollow noopener" target="_blank">
+          Reservar no Booking →
+        </a>
+        <a class="cta cta-airbnb" href="https://www.airbnb.com.br/rooms/1606078370490831797" rel="sponsored nofollow noopener" target="_blank">
+          Reservar no Airbnb →
+        </a>
+      </div>
+      <span class="cta-note">Você é direcionado para a página oficial do estabelecimento</span>
     </div>
     <div class="hero-image">
       <img src="https://images.unsplash.com/photo-1587061949409-02df41d5e562?w=900&q=80&auto=format" alt="Vista da Serra da Mantiqueira em Campos do Jordão" loading="eager">
@@ -334,11 +342,16 @@ footer strong{color:#fff;font-size:14px;display:block;margin-bottom:6px}
 
 <section class="final-cta">
   <div class="container">
-    <h2>Confira preço e disponibilidade no Booking</h2>
-    <p>Veja as 19 fotos reais da casa, as avaliações de quem se hospedou e os valores das diárias para o seu período.</p>
-    <a class="cta" href="https://www.booking.com/hotel/br/campos-do-jordao-the-old-fashioned-way.pt-br.html?aid=2336990&label=pt-br-booking-desktop-W1U54z8DFZ0OwpPZfcyTvQS652804037930%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-334727874934%3Alp9210087%3Ali%3Adec%3Adm&sid=e8ddc3eaf86944dd993ff69bb0844c38&dest_id=8877501&dest_type=hotel&dist=0&group_adults=2&group_children=0&hapos=2&hpos=2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1774463307&srpvid=194f81e14a5c04c4&type=total&ucfs=1&chal_t=1778609577022&force_referer=" rel="sponsored nofollow noopener" target="_blank">
-      Ver disponibilidade e reservar →
-    </a>
+    <h2>Confira preço e disponibilidade</h2>
+    <p>Veja fotos atualizadas, avaliações de hóspedes e diárias para o seu período em uma das duas plataformas.</p>
+    <div class="cta-group" style="justify-content:center">
+      <a class="cta" href="https://www.booking.com/hotel/br/campos-do-jordao-the-old-fashioned-way.pt-br.html?aid=2336990&label=tf-cj-chale" rel="sponsored nofollow noopener" target="_blank">
+        Reservar no Booking →
+      </a>
+      <a class="cta cta-airbnb" href="https://www.airbnb.com.br/rooms/1606078370490831797" rel="sponsored nofollow noopener" target="_blank">
+        Reservar no Airbnb →
+      </a>
+    </div>
   </div>
 </section>
 
